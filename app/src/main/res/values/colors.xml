@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Основные цвета приложения -->
+    <color name="primary">#2874A6</color>
+    <color name="primary_dark">#1B4F72</color>
+    <color name="accent">#E74C3C</color>
+
+    <!-- Фон и текст -->
+    <color name="bg">#F4F6F7</color>
+    <color name="text">#2C3E50</color>
+    <color name="text_light">#7F8C8D</color>
+
+    <!-- Цвета лабиринта -->
+    <color name="maze_wall">#2C3E50</color>
+    <color name="maze_bg">#ECF0F1</color>
+    <color name="maze_start">#2ECC71</color>
+    <color name="maze_finish">#E74C3C</color>
+    <color name="maze_ball">#2874A6</color>
+
+    <!-- Стандартные (используются Material) -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

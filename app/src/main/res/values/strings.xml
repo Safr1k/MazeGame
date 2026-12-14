@@ -1,0 +1,46 @@
+<resources>
+    <string name="app_name">Лабиринт</string>
+
+    <!-- Меню -->
+    <string name="title_menu">Лабиринт</string>
+    <string name="subtitle_menu">Проведи шарик к финишу</string>
+    <string name="difficulty">Сложность</string>
+    <string name="control">Управление</string>
+    <string name="easy">Лёгкий (8×8)</string>
+    <string name="medium">Средний (12×12)</string>
+    <string name="hard">Сложный (18×18)</string>
+    <string name="touch">Касание</string>
+    <string name="tilt">Наклон</string>
+    <string name="start">Начать игру</string>
+    <string name="records">Рекорды</string>
+
+    <!-- Игра -->
+    <string name="pause">Пауза</string>
+    <string name="resume">Продолжить</string>
+    <string name="exit">Выход</string>
+    <string name="hits_count">Касания: %1$d</string>
+    <string name="time_format">%1$02d:%2$02d.%3$d</string>
+
+    <!-- Результат -->
+    <string name="congrats">Поздравляем! 🎉</string>
+    <string name="result_time">Время: %1$s</string>
+    <string name="result_hits">Касания: %1$d</string>
+    <string name="save">Сохранить результат</string>
+    <string name="saved">Сохранено ✓</string>
+    <string name="play_again">Играть снова</string>
+    <string name="back_to_menu">В меню</string>
+
+    <!-- Рекорды -->
+    <string name="no_records">Пока нет рекордов</string>
+    <string name="tab_easy">Лёгкий</string>
+    <string name="tab_medium">Средний</string>
+    <string name="tab_hard">Сложный</string>
+    <string name="record_position">#%1$d</string>
+    <string name="record_hits">%1$d кас.</string>
+
+    <!-- Диалоги -->
+    <string name="confirm_exit_title">Выход</string>
+    <string name="confirm_exit_message">Вернуться в меню? Прогресс будет потерян.</string>
+    <string name="yes">Да</string>
+    <string name="no">Нет</string>
+</resources>
